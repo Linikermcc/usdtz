@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USDT.z — Tether USD Bridged ZED20 (BEP-20)</title>
+<meta name="description" content="USDT.z is a bridged representation of Tether USD issued under the ZED20 standard on BNB Smart Chain. Verified BEP-20 contract, 18 decimals, paired with BSC-USD.">
+<link rel="icon" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0f0d; --panel:#101714; --line:#1e2b26; --txt:#e7efe9;
+    --dim:#8ea79b; --accent:#26a17b; --accent-2:#34d399;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--txt); font-family:Inter,system-ui,sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(900px 400px at 50% -10%,rgba(38,161,123,.16),transparent 70%);
+  }
+  .wrap{max-width:780px;margin:0 auto;padding:56px 22px 80px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:40px}
+  header img{width:56px;height:56px;flex:none}
+  h1{font-size:clamp(22px,4vw,30px);line-height:1.2;letter-spacing:-.02em}
+  .sub{color:var(--dim);font-size:14px;margin-top:4px}
+  .tag{
+    display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--accent-2);
+    border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.08);
+    padding:3px 9px;border-radius:999px;margin-bottom:10px
+  }
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0}
+  .cell{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .cell span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--dim);margin-bottom:6px}
+  .cell strong{font-size:16px;font-weight:600}
+  section{margin-top:36px}
+  h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent-2);margin-bottom:12px}
+  p{color:#c9d8d1;margin-bottom:12px}
+  .addr{
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;word-break:break-all;
+    background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:12px 14px;color:#d7e6df;margin-bottom:10px
+  }
+  .addr em{display:block;font-style:normal;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:5px;font-family:Inter,sans-serif}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .links a{
+    color:var(--txt);text-decoration:none;font-size:13px;font-weight:500;
+    border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 16px;
+    transition:.15s
+  }
+  .links a:hover{border-color:var(--accent);color:var(--accent-2)}
+  .note{
+    font-size:12.5px;color:var(--dim);border-left:2px solid var(--accent);
+    padding-left:12px;margin-top:14px
+  }
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);font-size:12px;color:var(--dim)}
+  a.mail{color:var(--accent-2);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="logo.svg" alt="USDT.z logo">
+    <div>
+      <span class="tag">BEP-20 · BNB Smart Chain</span>
+      <h1>Tether USD Bridged ZED20</h1>
+      <div class="sub">Symbol: USDT.z</div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="cell"><span>Decimals</span><strong>18</strong></div>
+    <div class="cell"><span>Total supply</span><strong>27,500,000,000</strong></div>
+    <div class="cell"><span>Transfer tax</span><strong>0%</strong></div>
+    <div class="cell"><span>Standard</span><strong>BEP-20</strong></div>
+  </div>
+
+  <section>
+    <h2>About</h2>
+    <p>USDT.z is a bridged representation of Tether USD issued under the ZED20 standard and deployed on BNB Smart Chain. The contract implements the BEP-20 specification with 18 decimals and a fixed supply, with no transfer tax, no minting and no pause mechanism.</p>
+    <p>The token is paired with BSC-USD on PancakeSwap, and the contract source code is verified and publicly readable on BscScan.</p>
+  </section>
+
+  <section>
+    <h2>Contract</h2>
+    <div class="addr"><em>Token</em>0x495aa3581CD27B510f1B3104F20eDeb3fb7B0F4A</div>
+    <div class="addr"><em>PancakeSwap pair (USDT.z / BSC-USD)</em>0x67410bB69Cf641e5BfF431DA2d32fECEc2271C96</div>
+    <div class="note">Always confirm the contract address above. Tokens with identical names exist on other contracts.</div>
+  </section>
+
+  <section>
+    <h2>Mechanics</h2>
+    <p>Supply is fixed at 27,500,000,000 units and cannot be increased — the contract has no mint function. Holders may burn their own balances. Transfers are unrestricted: there is no whitelist, no cooldown and no maximum transaction size.</p>
+  </section>
+
+  <section>
+    <h2>Official channels</h2>
+    <div class="links">
+      <a href="https://zedscan.net" target="_blank" rel="noopener">Website</a>
+      <a href="https://twitter.com/ZedxionC" target="_blank" rel="noopener">X</a>
+      <a href="https://t.me/zedxion" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://github.com/Zedscan" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://bscscan.com/token/0x495aa3581CD27B510f1B3104F20eDeb3fb7B0F4A" target="_blank" rel="noopener">BscScan</a>
+      <a href="https://dexscreener.com/bsc/0x67410bb69cf641e5bff431da2d32fecec2271c96" target="_blank" rel="noopener">DexScreener</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Team</h2>
+    <p><strong>Liniker</strong> — project maintainer. Contact and development activity through the channels above.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Project email: <a class="mail" href="mailto:linikermcc@proton.me">linikermcc@proton.me</a></p>
+  </section>
+
+  <footer>
+    USDT.z is an independent bridged asset and is not issued by Tether Limited. Nothing here is investment advice.
+  </footer>
+
+</div>
+</body>
+</html>

@@ -13,9 +13,9 @@ O contrato legado foi substituído porque tinha mint e whitelist, e o Blockaid o
 
 ## Liquidez
 
-- Par atual: `0x67410bB69Cf641e5BfF431DA2d32fECEc2271C96` — ~100 USDT / 100 USDT.z
-- Par legado: `0x58cc3A215DE8EC3Ad47fB706987E88fBd0017528` — ~96 USDT / 96 USDT.z, a migrar
-
+- Par atual: `0x67410bB69Cf641e5BfF431DA2d32fECEc2271C96` — ~196 USDT / ~196 USDT.z
+- Par legado: `0x58cc3A215DE8EC3Ad47fB706987E88fBd0017528` — zerado, migrado em 2026-12-18
+  
 ## Feito
 
 - Deploy via Team Finance, verificação Similar Match, pool criada, whitelist do par
@@ -26,7 +26,6 @@ O contrato legado foi substituído porque tinha mint e whitelist, e o Blockaid o
 
 ## Pendente
 
-- Migrar liquidez do par legado para o atual
 - Espalhar supply entre mais carteiras
 - Perfil no DexScreener (login por X ou Discord)
 - Pedido na CoinMarketCap

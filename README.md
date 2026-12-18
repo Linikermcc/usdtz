@@ -45,8 +45,8 @@ BEP-20 token on BNB Smart Chain, pegged 1:1 to USDT through an on-chain liquidit
 
 ## Links
 
-- Website: https://linikermcc.github.io/usdtz/
-- Contact: linikermcc@proton.me
+- Website: https://usdtz.org
+- Contact: contato@usdtz.org
 
 ## Disclaimer
 

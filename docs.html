@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Documentation — USDT.z</title>
+<meta name="description" content="Technical documentation for USDT.z: contract, mechanics, market, how to buy and limitations.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a href="/"><img src="/logo.svg" alt="USDT.z"></a>
+<nav><a href="/">Home</a><a href="/about.html">About</a><a href="/docs.html" aria-current="page">Docs</a><a href="/team.html">Team</a><a href="/contact.html">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Documentation</h1>
+<p class="lead">Everything needed to verify, read and use the contract.</p>
+<h2>Contract</h2>
+<table>
+<tr><th>Address</th><td><code>0x495aa3581CD27B510f1B3104F20eDeb3fb7B0F4A</code></td></tr>
+<tr><th>Network</th><td>BNB Smart Chain (BEP-20)</td></tr>
+<tr><th>Source code</th><td><a href="https://bscscan.com/token/0x495aa3581CD27B510f1B3104F20eDeb3fb7B0F4A">verified on BscScan</a></td></tr>
+</table>
+<h2>Supply and mechanics</h2>
+<p>27,500,000,000 units, 18 decimals, fixed at deployment. No mint function, no transfer tax, no cooldown, no whitelist, no maximum transaction size. Holders may burn their own balance. Name and symbol are immutable; the owner can update the metadata hash only.</p>
+<h2>Market</h2>
+<p>Traded against BSC-USD on PancakeSwap, pair <code>0x67410bB69Cf641e5BfF431DA2d32fECEc2271C96</code>. Liquidity is provided by the issuer.</p>
+<h2>How to buy</h2>
+<ol>
+<li>Open a BEP-20 wallet and add the contract address above</li>
+<li>Hold BSC-USD and a small amount of BNB for gas</li>
+<li>Swap BSC-USD for USDT.z on PancakeSwap</li>
+<li>Confirm the contract address before every trade</li>
+</ol>
+<h2>Limitations</h2>
+<ul>
+<li>No reserves behind the supply</li>
+<li>Price follows USDT only through pool liquidity, not through redemption</li>
+<li>Shallow liquidity: large trades move the price</li>
+<li>Market cap figures are theoretical, not backed by liquidity</li>
+<li>Single maintainer</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Is this Tether?</strong> No. It is an independent contract that copies an existing unit. Tether does not issue it and holds no relationship with it.</p>
+<p><strong>Can I redeem it for USDT?</strong> Not formally. You can sell it into the PancakeSwap pool, at the price the pool offers.</p>
+<p><strong>Is there a tax?</strong> No. 0% on transfers.</p>
+<p><strong>Can supply increase?</strong> No. There is no mint function.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>USDT.z is not issued by Tether. Not affiliated with Tether, Binance or Zedxion. No reserves; not redeemable.</p>
+</div></footer>
+</body>
+</html>

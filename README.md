@@ -32,9 +32,17 @@ BEP-20 token on BNB Smart Chain, pegged 1:1 to USDT through an on-chain liquidit
 
 ## Repository layout
 
+## Repository layout
+
 - `index.html` — project landing page
 - `logo.svg` — project logo
 - `docs/status.md` — technical status and roadmap
+- `docs/verification.md` — verification record and build parameters
+- `docs/security.md` — scanner results and open warnings
+- `docs/faq.md` — frequent questions
+- `docs/wallets.md` — wallet roles
+- `contract/abi.json` — contract ABI
+- `contract/BurnableTeamToken.sol` — contract source
 
 ## Links
 

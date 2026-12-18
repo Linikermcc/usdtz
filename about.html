@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — USDT.z</title>
+<meta name="description" content="Specification and scope of USDT.z, a BEP-20 token on BNB Smart Chain.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a href="/"><img src="/logo.svg" alt="USDT.z"></a>
+<nav><a href="/">Home</a><a href="/about.html" aria-current="page">About</a><a href="/docs.html">Docs</a><a href="/team.html">Team</a><a href="/contact.html">Contact</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>About USDT.z</h1>
+<p class="lead">A BEP-20 token deployed on BNB Smart Chain as a replica of an existing token unit.</p>
+<h2>Why it exists</h2>
+<p>The token was created as a settlement unit for a private business counterparty that required a replica identical to the existing USDT.z — same name, symbol, supply and decimals — so both parties could operate against the same unit reference. It is not a bridge and does not hold reserves.</p>
+<h2>Specification</h2>
+<table>
+<tr><th>Standard</th><td>BEP-20 (BNB Smart Chain)</td></tr>
+<tr><th>Decimals</th><td>18</td></tr>
+<tr><th>Total supply</th><td>27,500,000,000 — fixed at deployment</td></tr>
+<tr><th>Transfer tax</th><td>0%</td></tr>
+<tr><th>Mint function</th><td>none</td></tr>
+<tr><th>Pause mechanism</th><td>none</td></tr>
+<tr><th>Burn</th><td>holders may burn their own balance</td></tr>
+<tr><th>Owner</th><td>single address, held by the issuer</td></tr>
+</table>
+<h2>Scope and limits</h2>
+<ul>
+<li>Not issued by Tether, and not affiliated with Tether, Binance or Zedxion</li>
+<li>Not redeemable against reserves — there is no backing treasury</li>
+<li>Price follows USDT only through pool liquidity, not through redemption</li>
+<li>Not the original USDT.z contract, which is <code>0x4be35ec329343d7d9f548d42b0f8c17fffe07db4</code></li>
+</ul>
+<div class="note">Full mechanics and limitations are in the <a href="/docs.html">documentation</a>.</div>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>USDT.z is not issued by Tether. Not affiliated with Tether, Binance or Zedxion. No reserves; not redeemable.</p>
+</div></footer>
+</body>
+</html>

@@ -30,7 +30,6 @@ BEP-20 token on BNB Smart Chain, pegged 1:1 to USDT through an on-chain liquidit
 - Source code public and verified on BscScan (Similar Match, bytecode published by the Team Finance token tool)
 - Automated security scanners: 0 risk elements reported
 
-## Repository layout
 
 ## Repository layout
 
